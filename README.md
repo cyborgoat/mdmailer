@@ -9,7 +9,7 @@ Turn Markdown into branded newsletters, announcements, and invitations. Preview 
 Install the [mdmailer skill](SKILL.md) in the folder where you want to work on emails:
 
 ```sh
-npx skills add cyborgoat/mdmailer --skill mdmailer
+npx skills add cyborgoat/mdmailer
 ```
 
 Then prompt your agent:

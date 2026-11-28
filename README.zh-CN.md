@@ -9,7 +9,7 @@
 在准备编写邮件的目录中安装 [mdmailer 技能](SKILL.md)：
 
 ```sh
-npx skills add cyborgoat/mdmailer --skill mdmailer
+npx skills add cyborgoat/mdmailer
 ```
 
 然后向智能体描述任务：

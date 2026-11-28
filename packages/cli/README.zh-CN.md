@@ -116,7 +116,7 @@ date: 2026-10-01
 在准备编写邮件的目录中安装 [mdmailer 技能](https://github.com/cyborgoat/mdmailer/blob/main/SKILL.md)：
 
 ```sh
-npx skills add cyborgoat/mdmailer --skill mdmailer
+npx skills add cyborgoat/mdmailer
 ```
 
 告诉智能体要写什么邮件、需要哪些输出。技能可以获取命令行工具并初始化项目。如果已运行过 `init`，也可以请智能体阅读它复制到邮件项目中的 `SKILL.md`。

@@ -149,7 +149,7 @@ theme:
 Install the [mdmailer skill](https://github.com/cyborgoat/mdmailer/blob/main/SKILL.md) from the folder where you want to work on emails:
 
 ```sh
-npx skills add cyborgoat/mdmailer --skill mdmailer
+npx skills add cyborgoat/mdmailer
 ```
 
 Describe the email and the outputs you want. The skill can fetch the CLI and set up a fresh workspace. If you already ran `init`, you can ask your agent to read the `SKILL.md` it copied into your email project.
