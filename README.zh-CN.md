@@ -16,9 +16,9 @@ npx skills add cyborgoat/mdmailer --skill mdmailer
 
 > 用 mdmailer 写一封中文简报，介绍新版团队手册。使用默认品牌样式，把 HTML、EML 和 PNG 保存到 `emails/`。
 
-智能体可以通过 npm 获取命令行工具、创建项目配置并导出邮件。此流程需要 Node.js 24 或更高版本及 npm。
+**使用此技能时，智能体会替你完成 mdmailer 的设置。** 它会检查 Node.js 24 或更高版本及 npm，按需准备命令行工具和项目配置，并导出你指定的文件。
 
-## 安装
+## 手动设置
 
 需要 **Node.js 24 或更高版本**。在存放邮件项目的目录中安装命令行工具，然后运行初始化向导：
 
@@ -28,6 +28,8 @@ npx mdmailer init
 ```
 
 将项目名称设为 “team-mail”，然后选择主题。向导会创建 `team-mail/` 目录，里面有中英文邮件模板、品牌配置文件和占位标志。
+
+如果已检出源代码，可以按手动设置步骤构建命令行工具并配置 `packages/cli/mdmailer.config.json`。[从源代码手动设置](SKILL.md#from-a-source-checkout)
 
 ## 使用指南
 

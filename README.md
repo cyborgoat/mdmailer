@@ -16,9 +16,9 @@ Then prompt your agent:
 
 > Use mdmailer to draft an English newsletter about our new team handbook. Use starter branding and save HTML, EML, and PNG in `emails/`.
 
-The agent can fetch the CLI with npm, create the workspace config, and export the email. This workflow requires Node.js 24 or later and npm.
+**When you use the skill, the agent sets up mdmailer for you.** It checks for Node.js 24 or later and npm, prepares the CLI and workspace config as needed, and exports the requested files.
 
-## Installation
+## Manual setup
 
 Use **Node.js 24 or later**. In the folder where you keep your email projects, install the CLI and run the setup wizard:
 
@@ -28,6 +28,8 @@ npx mdmailer init
 ```
 
 Enter “team-mail” as the project name and choose a theme. The wizard creates `team-mail/` with starter emails in English and Chinese, a branding config, and a placeholder logo.
+
+If you already have a source checkout, follow the manual checkout steps to build the CLI and configure `packages/cli/mdmailer.config.json`. [Manual setup from a source checkout](SKILL.md#from-a-source-checkout)
 
 ## Usage
 
